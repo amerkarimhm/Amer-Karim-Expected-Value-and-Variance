@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-expected-value-and-variance",
+  "version": "1.0.0",
+  "description": "Expected value and variance in Arabic: a distribution from its table, the binomial from n and p, and the table checked against np and np(1-p)",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["maths", "statistics", "probability", "expected value", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
